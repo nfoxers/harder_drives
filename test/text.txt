@@ -1,0 +1,20 @@
+this is a test file to be sent as ICMP echo data payloads as a whole or occasionally fragmented into N-byte blocks
+abcdefghijklmnopqrstuvwxyz1234567890
+e pluribus unum
+aus vielen einer
+ich habe eine katze gesendet
+this is a test file to be sent as ICMP echo data payloads as a whole or occasionally fragmented into N-byte blocks
+abcdefghijklmnopqrstuvwxyz1234567890
+e pluribus unum
+aus vielen einer
+ich habe eine katze gesendet
+this is a test file to be sent as ICMP echo data payloads as a whole or occasionally fragmented into N-byte blocks
+abcdefghijklmnopqrstuvwxyz1234567890
+e pluribus unum
+aus vielen einer
+ich habe eine katze gesendet
+this is a test file to be sent as ICMP echo data payloads as a whole or occasionally fragmented into N-byte blocks
+abcdefghijklmnopqrstuvwxyz1234567890
+e pluribus unum
+aus vielen einer
+ich habe eine katze gesendet
