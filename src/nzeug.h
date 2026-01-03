@@ -11,7 +11,7 @@
 #include <unistd.h>
 #include <errno.h>
 
-#define PACKMAX 512
+#define PACKMAX 500
 #define MAXHOST 100
 
 int recv_response(int sock, uint8_t *payload, size_t len, uint16_t id, uint16_t seq, struct sockaddr *saddr);

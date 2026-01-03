@@ -55,7 +55,7 @@ int recv_response(int sock, uint8_t *payload, size_t len, uint16_t id, uint16_t 
       if(errno == EAGAIN || errno == EWOULDBLOCK) {
         memset(payload, 0, len);
         free(buf);
-        printf("TIMEOUT!\n");
+        //printf("TIMEOUT!\n");
         return 0;
       }
       perror("recvfrom failed");
